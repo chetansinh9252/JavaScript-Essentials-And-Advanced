@@ -1,0 +1,47 @@
+1. You are building a creator bio-link page where profile details and links are
+rendered dynamically after page load. Explain how JavaScript execution,
+variable scoping (let/const), and DOM selection work together to populate the
+UI correctly
+
+ANS=>: Jab page load hota hai, JavaScript execute hoti hai. let aur const variables me profile data store kiya jata hai. DOM selection (getElementById, querySelector) se HTML elements select kiye jate hain aur unme dynamic data insert karke UI populate ki jati hai
+
+
+
+2. A “Verified Creator” badge should appear only if the follower count crosses a
+threshold and should update automatically when data changes. Explain how
+conditional logic, truthy/falsy values, and DOM manipulation enable this
+behavior
+
+ANS=>: Conditional statements (if/else) follower count check karte hain. Agar follower count threshold se zyada ho to badge show hota hai, warna hide hota hai. Truthy/Falsy values condition evaluate karne me help karti hain. DOM manipulation se badge add, remove ya update kiya jata hai jab data change hota hai
+
+
+
+3. Users can add multiple social links dynamically. Explain how arrays of objects,
+loops, and template literals are used together to render and maintain this list
+efficiently
+
+ANS=>: Social links ko array of objects me store kiya jata hai. Loops (for, forEach) array ke har item ko iterate karte hain. Template literals (${}) se dynamic HTML create hota hai aur links efficiently render hote hain. Naya link add hone par array update karke UI dobara render ki ja sakti hai
+
+
+
+4. When the page reloads, previously added links must still appear. Explain how
+LocalStorage and JSON conversion help persist and restore application state,
+and what issues arise if this sync is missed.
+
+ANS=>: Data ko save karne ke liye JSON.stringify() se string me convert karke LocalStorage me store kiya jata hai. Reload par JSON.parse() se data wapas object/array me convert karke restore kiya jata hai. Agar sync na ho to page reload ke baad saare links aur state lose ho jayenge
+
+
+
+5. Clicking the delete icon on any link should remove it immediately without
+refreshing the page. Explain how event handling and event delegation support
+this interaction
+
+ANS=>: Delete button par click event listener lagaya jata hai. Click hote hi selected link array aur DOM dono se remove ho jata hai bina page refresh ke. Event delegation me parent element par listener lagaya jata hai jo dynamically added links ke delete events bhi handle kar leta hai
+
+
+
+6. 6. As the app grows, logic becomes harder to manage in one file. Explain how 
+modular JavaScript (imports/exports) improves maintainability and scalability
+
+
+Modules code ko alag-alag files me organize karte hain. export se functions ya variables share kiye jate hain aur import se use kiye jate hain. Isse code readable, reusable aur maintainable banta hai. Bade projects me debugging aur scalability bhi aasaan ho jati hai
